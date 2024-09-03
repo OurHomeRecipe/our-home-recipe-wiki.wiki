@@ -1,1 +1,2 @@
-Welcome to the our-home-recipe-wiki wiki!
+우리집 냉장고의 각종 문서를 모아놓은 곳입니다.
+
