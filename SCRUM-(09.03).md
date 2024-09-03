@@ -7,7 +7,7 @@
 |  🍜  |       어제 한 일     |     오늘 할 일       |
 |:---:|-----------------------|---------------------|
 |  성오  |                       |                     |
-|  현수  |  RestfulAPI 정리       |      RestDocs + Swagger Test 코드 연계               |
+|  현수  |  RestfulAPI 정리       |      RestDocs + Swagger / Test 코드 연계               |
 |  광우  |                       |                     |
 |  현우  |                       |                     |
 
