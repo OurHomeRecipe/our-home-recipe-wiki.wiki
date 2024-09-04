@@ -1,21 +1,21 @@
 ## 🎯 프로젝트 소개
-* 요구사항 정의서
+* 📑 요구사항 정의서
 
 ## 👥 팀원 소개
 
 ## 🗓️ 토요일 정기 회의
 
-## 공통 문서
-* [Git Convention](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/Git-Convention)
-* [코드 스타일](https://github.com/OurHomeRecipe/our-home-recipe-backend/wiki/%EC%BD%94%EB%93%9C-%EC%8A%A4%ED%83%80%EC%9D%BC/_edit)
+## 📄 공통 문서
+* 📝 [Git Convention](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/Git-Convention)
+* 💻 [코드 스타일](https://github.com/OurHomeRecipe/our-home-recipe-backend/wiki/%EC%BD%94%EB%93%9C-%EC%8A%A4%ED%83%80%EC%9D%BC/_edit)
 
-## Backend 관련
+## 🔧 Backend 관련
 
-## Frontend 관련
-* [프로젝트 구조 가이드 (Front-End)](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0-%EA%B0%80%EC%9D%B4%EB%93%9C-(Front%E2%80%90End))
+## 🎨 Frontend 관련
+* 📂 [프로젝트 구조 가이드 (Front-End)](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0-%EA%B0%80%EC%9D%B4%EB%93%9C-(Front%E2%80%90End))
 
 ## 📅 스크럼
-* [09.03](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.03))
-* [09.04](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.04))
+* 🗓️ [09.03](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.03))
+* 🗓️ [09.04](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.04))
 
 
