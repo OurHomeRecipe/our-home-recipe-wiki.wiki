@@ -1,5 +1,5 @@
 ## 🎯 프로젝트 소개
-* 📑 요구사항 정의서
+* 📑 [요구사항 정의서](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EC%9D%98%EC%84%9C)
 
 ## 👥 팀원 소개
 
