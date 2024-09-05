@@ -17,5 +17,5 @@
 ## 📅 스크럼
 * 🗓️ [09.03](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.03))
 * 🗓️ [09.04](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.04))
-
+* 🗓️ [09.05](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.05))
 
