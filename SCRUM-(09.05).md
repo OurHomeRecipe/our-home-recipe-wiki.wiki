@@ -8,7 +8,7 @@
 |  성오  |                       |                     |
 |  현수  |              Test Code + 예외 처리 공부         |                     |
 |  준혁  |           d3라이브러리 공부 ,오픈소스 참여            |                    |
-|  광우  |             Restdocs + Swagger 환경설정 세팅          |                     |
+|  광우  |             Restdocs + Swagger 환경설정 세팅          |           Restdocs + Swagger 환경설정 세팅          |
 |  현우  |       JavaScript 기초 공부      |     JavaScript 기초 공부      |
 
 * 스크럼으로 결정된 사항 - 백엔드에 한하여 TDD 방법론 적용 (09/05)
