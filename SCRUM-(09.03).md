@@ -9,5 +9,5 @@
 | 성오 | 요구사항 정의서 작성 및 Wiki Repo 생성 | 요구사항 정의서 작성                     |
 | 현수 | RestfulAPI 정리              | RestDocs + Swagger / Test 코드 연계 |
 | 광우 |             JAVA 컬렉션 공부               |                 REST Docs + Swagger 공부                |
-| 현우 |                            |                                 |
+| 현우 |     JavaScript 기초 공부        |      JavaScript 기초 공부        |
 
