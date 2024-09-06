@@ -16,7 +16,7 @@
 
 2. 📄 요구사항 정의서 관련 논의 사항 (09/06)
 
-<div>&nbsp;&nbsp;&nbsp;</div><details>
+<details>
 <div>&nbsp;&nbsp;&nbsp;</div><summary>접기/펼치기</summary>
 
 👉 우리집 레시피 앱을 어떤 사람들이 쓸 것인가?
