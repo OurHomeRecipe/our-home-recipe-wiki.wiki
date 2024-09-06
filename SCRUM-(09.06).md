@@ -16,8 +16,8 @@
 
 2. 📄 요구사항 정의서 관련 논의 사항 (09/06)
 
-     <details>
-     <summary>접기/펼치기</summary>
+<details>
+<summary>접기/펼치기</summary>
 
 👉 우리집 레시피 앱을 어떤 사람들이 쓸 것인가?
   - 식재료 관리 및 낭비 방지에 대한 의지가 있는 사람들
@@ -44,16 +44,3 @@
   - 라이브러리 존재, 구현은 가능.
 
 </details>
-
-## 접기 시작
-
-<details>
-<summary>접기/펼치기</summary>
-
-<!-- summary 아래 한칸 공백 두어야함 -->
-## 접은 제목
-접은 내용
-</details>
-
-## 접기 끝
-출처: https://young-cow.tistory.com/44 [어린소:티스토리]
