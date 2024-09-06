@@ -15,9 +15,8 @@
 1. 📄 백엔드에 한하여 TDD 방법론 적용 (09/05)
 
 2. 📄 요구사항 정의서 관련 논의 사항 (09/06)
-
 <details>
-<div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div><summary>접기/펼치기</summary>
+<summary>접기/펼치기</summary>
 
 👉 우리집 레시피 앱을 어떤 사람들이 쓸 것인가?
   - 식재료 관리 및 낭비 방지에 대한 의지가 있는 사람들
