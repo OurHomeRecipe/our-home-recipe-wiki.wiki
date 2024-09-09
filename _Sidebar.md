@@ -21,6 +21,7 @@
 * 📂 [프로젝트 구조 가이드 (Front-End)](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0-%EA%B0%80%EC%9D%B4%EB%93%9C-(Front%E2%80%90End))
 ### 팀별 회의
 * 📊 [Front-End 팀별 회의 (09.09 [월])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/%F0%9F%93%8A-Front%E2%80%90End-%ED%8C%80%EB%B3%84-%ED%9A%8C%EC%9D%98-(09.09))
+* ⚙️ [Back-End 팀별 회의 (09.09 [월])] (https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/%E2%9A%99%EF%B8%8F--Back%E2%80%90End-%ED%8C%80%EB%B3%84-%ED%9A%8C%EC%9D%98-(09.09))
 
 ## 🗓️ 스크럼
 * 🗓️ [SCRUM (09.03 [화])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.03-%5B%ED%99%94%5D))
