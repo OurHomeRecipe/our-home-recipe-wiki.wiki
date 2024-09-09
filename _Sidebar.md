@@ -4,6 +4,7 @@
 ## 👥 팀원 소개
 
 ## 🗓️ 토요일 정기 회의
+* 🗓️ [09.07](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/%EC%A0%95%EA%B8%B0%ED%9A%8C%EC%9D%98-(09.07))
 
 ## 📄 공통 문서
 * 📝 [Git Convention](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/Git-Convention)
