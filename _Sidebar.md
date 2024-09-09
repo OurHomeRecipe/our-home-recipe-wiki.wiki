@@ -22,9 +22,9 @@
 ### 팀별 회의
 
 ## 🗓️ 스크럼
-* 🗓️ [SCRUM (09.03)](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.03))
-* 🗓️ [SCRUM (09.04)](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.04))
-* 🗓️ [SCRUM (09.05)](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.05))
-* 🗓️ [SCRUM (09.06)](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.06))
-* 🗓️ [SCRUM (09.09)](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.09))
+* 🗓️ [SCRUM (09.03 [화])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.03))
+* 🗓️ [SCRUM (09.04 [수])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.04))
+* 🗓️ [SCRUM (09.05 [목])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.05))
+* 🗓️ [SCRUM (09.06 [금])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.06))
+* 🗓️ [SCRUM (09.09 [월])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.09))
 
