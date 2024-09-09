@@ -7,7 +7,7 @@
 | 성오 | 요구사항 정의서 1차 완성             | Spring Security 환경 설정 |
 | 현수 |                            |                       |
 | 준혁 | 오픈소스 참여                    |                       |
-| 광우 | Restdocs + Swagger 환경설정 세팅 |                       |
+| 광우 | Restdocs + Swagger 환경설정 세팅 |           Restdocs + Swagger 문서화 부분 정리            |
 | 현우 | JavaScript 기초 공부           | JavaScript 기초 공부      |
 
 ## 주요 논의 내용
