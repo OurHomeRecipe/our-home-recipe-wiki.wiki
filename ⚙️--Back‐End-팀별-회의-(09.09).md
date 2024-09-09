@@ -12,7 +12,7 @@ CI/CD 도구 사용: GitHub Actions
 CI/CD 환경 설정 파일이 저장소에 포함되어 있음
 
 ###  🔄 CI/CD 파이프라인:
-'dev' 브랜치에서 'main' 브랜치로 merge 시 자동 배포 프로세스 시작
+'dev' 브랜치로 merge 시 자동 배포 프로세스 시작
 
 ###  🐳 Docker를 사용한 컨테이너화:
 프로젝트 관련 파일들을 포함한 Docker 이미지 생성
