@@ -1,4 +1,5 @@
 🛠️ 개발 환경:
+
 DB만 존재한다고 가정 (MySQL Workbench로 대체 가능)
 CI/CD 도구 사용: GitHub Actions
 👨‍💻 개발 프로세스:
