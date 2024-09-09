@@ -5,7 +5,7 @@
 ###  🛠️ 개발 환경:
 
 DB만 존재한다고 가정 (MySQL Workbench로 대체 가능)
-CI/CD 도구 사용: GitHub Actions
+But, CI/CD 파이프라인 구축을 할 것임. 도구 사용: GitHub Actions,Docker etc
 
 ###  👨‍💻 개발 프로세스:
 개발자가 'dev' 브랜치에 코드를 push
