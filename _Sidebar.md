@@ -24,8 +24,8 @@
 
 ## 🗓️ 스크럼
 * 🗓️ [SCRUM (09.03 [화])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.03-%5B%ED%99%94%5D))
-* 🗓️ [SCRUM (09.04 [수])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.04)](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.04-%5B%EC%88%98%5D)))
+* 🗓️ [SCRUM (09.04 [수])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.04-%5B%EC%88%98%5D))
 * 🗓️ [SCRUM (09.05 [목])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.05-%5B%EB%AA%A9%5D))
 * 🗓️ [SCRUM (09.06 [금])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.06-%5B%EA%B8%88%5D))
-* 🗓️ [SCRUM (09.09 [월])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.09)](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.09-%5B%EC%9B%94%5D)))
+* 🗓️ [SCRUM (09.09 [월])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.09-%5B%EC%9B%94%5D))
 
