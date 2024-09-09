@@ -13,13 +13,13 @@
 ## 🔧 Back-End
 ### 적용 사항
 * 📂 [dev 브랜치 병합 정책](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/dev-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EB%B3%91%ED%95%A9-%EC%A0%95%EC%B1%85)
-### 부서 별 회의
+### 팀별 회의
 
 
 ## 🎨 Front-End 
 ### 적용 사항
 * 📂 [프로젝트 구조 가이드 (Front-End)](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0-%EA%B0%80%EC%9D%B4%EB%93%9C-(Front%E2%80%90End))
-### 부서 별 회의
+### 팀별 회의
 
 ## 🗓️ 스크럼
 * 🗓️ [SCRUM (09.03)](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.03))
