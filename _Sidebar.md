@@ -1,9 +1,5 @@
-## 🎯 프로젝트 소개
-* 📑 [요구사항 정의서](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EC%9D%98%EC%84%9C)
-
-## 👥 팀원 소개
-
 ## 📄 공통 문서
+* 📑 [요구사항 정의서](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EC%9D%98%EC%84%9C)
 * 📝 [Git Convention](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/Git-Convention)
 * 💻 [코드 스타일](https://github.com/OurHomeRecipe/our-home-recipe-backend/wiki/%EC%BD%94%EB%93%9C-%EC%8A%A4%ED%83%80%EC%9D%BC/_edit)
 
