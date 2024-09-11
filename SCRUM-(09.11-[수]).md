@@ -138,6 +138,17 @@
 
 <br>
 
+👉 **결정된 사항**
+
+- TypeScript
+- React
+- React-Query
+- React-router-dom
+- Redux-Toolkit
+- AXIOS
+- Tailwind
+- Framer-Motion (React 애니메이션 라이브러리)
+
 👉 **json-server** 
 
 - 백엔드와의 개발 속도가 차이날 경우 활용 필요
