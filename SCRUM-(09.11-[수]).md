@@ -85,7 +85,7 @@
 
 </details>
 
-#### 4. 📄 와이어프레임 1차 피드백 (09/10)
+#### 4. 📄 WireFrame 1차 피드백 (09/10)
 
 <details>
 <summary>접기/펼치기</summary>
@@ -173,7 +173,7 @@
 
 </details>
 
-#### 6. 📄 와이어프레임 2차 피드백 (09/11)
+#### 6. 📄 WireFrame 2차 피드백 (09/11)
 
 <details>
 <summary>접기/펼치기</summary>
