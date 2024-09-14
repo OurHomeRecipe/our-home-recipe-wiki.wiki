@@ -13,7 +13,7 @@
 * 📊 [[FE] 팀별 회의 (09.09 [월])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/%F0%9F%93%8A-Front%E2%80%90End-%ED%8C%80%EB%B3%84-%ED%9A%8C%EC%9D%98-(09.09))
 * ⚙️ [[BE] 팀별 회의 (09.09 [월])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/%E2%9A%99%EF%B8%8F--Back%E2%80%90End-%ED%8C%80%EB%B3%84-%ED%9A%8C%EC%9D%98-(09.09))
 * ⚙️ [[BE] 팀별 회의 (09.11 [수])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/%E2%9A%99%EF%B8%8F--Back%E2%80%90End-%ED%8C%80%EB%B3%84-%ED%9A%8C%EC%9D%98-(09.11))
-* ⚙️ [[BE] 팀별 회의 (09.14 [금])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/asdf)
+* ⚙️ [[BE] 팀별 회의 (09.14 [금])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/%E2%9A%99%EF%B8%8F-Back%E2%80%90End-%ED%8C%80%EB%B3%84-%ED%9A%8C%EC%9D%98-(09.14))
 
 ## 🗓️ 스크럼
 * 🗓️ [(09.03 [화])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.03-%5B%ED%99%94%5D))
