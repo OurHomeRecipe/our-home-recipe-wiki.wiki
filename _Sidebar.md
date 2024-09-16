@@ -17,15 +17,21 @@
 * ⚙️ [[BE] 팀별 회의 (09.15 [일])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/%E2%9A%99%EF%B8%8F-Back%E2%80%90End-%ED%8C%80%EB%B3%84-%ED%9A%8C%EC%9D%98-(09.15))
 
 ## 🗓️ 스크럼
+
+#### 9월 1주차
 * 🗓️ [(09.03 [화])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.03-%5B%ED%99%94%5D))
 * 🗓️ [(09.04 [수])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.04-%5B%EC%88%98%5D))
 * 🗓️ [(09.05 [목])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.05-%5B%EB%AA%A9%5D))
 * 🗓️ [(09.06 [금])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.06-%5B%EA%B8%88%5D))
+
+#### 9월 2주차
 * 🗓️ [(09.09 [월])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.09-%5B%EC%9B%94%5D))
 * 🗓️ [(09.10 [화])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.10-%5B%ED%99%94%5D))
 * 🗓️ [(09.11 [수])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.11-%5B%EC%88%98%5D))
 * 🗓️ [(09.12 [목])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.12-%5B%EB%AA%A9%5D))
 * 🗓️ [(09.13 [금])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.13-%5B%EA%B8%88%5D))
+
+#### 9월 3주차
 * 🗓️ [(09.16 [월])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.16-%5B%EC%9B%94%5D))
 
 ## 📅 토요일 정기 회의
