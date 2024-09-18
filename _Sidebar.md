@@ -34,6 +34,7 @@
 #### 9월 3주차
 * 🗓️ [(09.16 [월])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.16-%5B%EC%9B%94%5D))
 * 🗓️ [(09.17 [화])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.17-%5B%ED%99%94%5D))
+* 🗓️ [(09.18 [수])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.18-%5B%EC%88%98%5D))
 
 ## 📅 토요일 정기 회의
 * 📅 [정기회의 (09.07)](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/%EC%A0%95%EA%B8%B0%ED%9A%8C%EC%9D%98-(09.07))
