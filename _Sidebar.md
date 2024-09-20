@@ -40,4 +40,5 @@
 
 ## 📅 토요일 정기 회의
 * 📅 [정기회의 (09.07)](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/%EC%A0%95%EA%B8%B0%ED%9A%8C%EC%9D%98-(09.07))
+* 📅 [정기회의 (09.18)](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/%F0%9F%93%85-%EC%A0%95%EA%B8%B0%ED%9A%8C%EC%9D%98-(09.18))
 
