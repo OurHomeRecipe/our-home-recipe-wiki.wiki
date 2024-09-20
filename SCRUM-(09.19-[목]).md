@@ -155,7 +155,7 @@
 - Redux-Toolkit
 - AXIOS
 - Tailwind
-- Framer-Motion (React 애니메이션 라이브러리)
+- ~~Framer-Motion (React 애니메이션 라이브러리)~~ 📌 09/20 결정 📌
 
 👉 **json-server** 
 
