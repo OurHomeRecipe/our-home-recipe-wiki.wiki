@@ -38,7 +38,7 @@
 * 🗓️ [(09.18 [수])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.18-%5B%EC%88%98%5D))
 * 🗓️ [(09.19 [목])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.19-%5B%EB%AA%A9%5D))
 
-## 📅 토요일 정기 회의
+## 📅 정기 회의
 * 📅 [정기회의 (09.07 [토])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/%F0%9F%93%85-%EC%A0%95%EA%B8%B0%ED%9A%8C%EC%9D%98-(09.07-%5B%ED%86%A0%5D))
 * 📅 [정기회의 (09.20 [금])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/%F0%9F%93%85-%EC%A0%95%EA%B8%B0%ED%9A%8C%EC%9D%98-(09.20-%5B%EA%B8%88%5D))
 
