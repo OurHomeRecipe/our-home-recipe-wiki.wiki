@@ -39,7 +39,7 @@
 * 🗓️ [(09.19 [목])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.19-%5B%EB%AA%A9%5D))
 * 🗓️ [(09.21 [토])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.21-%5B%ED%86%A0%5D))
 
-#### 9월 3주차
+#### 9월 4주차
 * 🗓️ [(09.23 [월])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.23-%5B%EC%9B%94%5D))
 * 🗓️ [(09.24 [화])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(09.24-%5B%ED%99%94%5D))
 
