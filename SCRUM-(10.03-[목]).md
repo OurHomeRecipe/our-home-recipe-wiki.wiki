@@ -9,9 +9,9 @@
 
 ## 주요 논의 내용
 
-#### 1. 📄 백엔드에 한하여 TDD 방법론 적용 (09/05) 📌 프로젝트 내 반영 📌
+#### 1. 📄 백엔드에 한하여 TDD 방법론 적용 📌 프로젝트 내 반영 📌
 
-#### 2. 📄 요구사항 정의서 관련 논의 사항 (09/06)
+#### 2. 📄 요구사항 정의서 관련 논의 사항
 
 <details>
 <summary>접기/펼치기</summary>
@@ -63,7 +63,7 @@
 
 </details>
 
-#### 3. 📄 향후 스크럼 진행 방향 (09/09)
+#### 3. 📄 향후 스크럼 진행 방향
 
 <details>
 <summary>접기/펼치기</summary>
@@ -81,7 +81,7 @@
 
 </details>
 
-#### 4. 📄 WireFrame 1차 피드백 (09/10)
+#### 4. 📄 WireFrame 1차 피드백
 
 <details>
 <summary>접기/펼치기</summary>
@@ -127,7 +127,7 @@
 
 </details>
 
-#### 5. 📄 Front-End 기술 스택 재정립 (09/11)
+#### 5. 📄 Front-End 기술 스택 재정립
 
 <details>
 <summary>접기/펼치기</summary>
@@ -169,7 +169,7 @@
 
 </details>
 
-#### 6. 📄 WireFrame 2차 피드백 (09/11)
+#### 6. 📄 WireFrame 2차 피드백
 
 <details>
 <summary>접기/펼치기</summary>
@@ -193,7 +193,7 @@
 
 </details>
 
-#### 7. 📄 프로젝트 1차, 2차 목표 설정 (09/12)
+#### 7. 📄 프로젝트 1차, 2차 목표 설정
 
 <details>
 <summary>접기/펼치기</summary>
@@ -206,7 +206,7 @@
 
 </details>
 
-#### 8. 📄 스크럼 진행 일자 변경 (09/13)
+#### 8. 📄 스크럼 진행 일자 변경
 
 <details>
 <summary>접기/펼치기</summary>
