@@ -7,13 +7,13 @@
 | POST   | [`/member/login`](#로그인-api)                       | 로그인          | N/A          | N/A           |
 | POST   | [`/member/logout`](#로그아웃-api)                     | 로그아웃         | Required     | N/A           |
 | POST   | [`/member/follow/{followingId}`](#회원-팔로우-api)     | 회원 팔로우       | Required     | N/A           |
+| POST   | [`/member/unfollow/{followingId}`](#회원-언팔로우-api)  | 회원 언팔로우      | Required     | N/A           |
 | GET    | [`/member/me/profile`](#내-프로필-조회-api)             | 내 프로필 조회     | Required     | N/A           |
 | POST   | [`/member/me/profile`](#내-프로필-수정-api)             | 내 프로필 수정     | Required     | N/A           |
 | GET    | [`/member/search/{nickname}`](#회원-검색-api)         | 회원 검색        | Required     | N/A           |
 | GET    | [`/member/token/refresh`](#토큰-재발급-api)            | 토큰 재발급       | N/A          | Required      |
 | POST   | [`/member/email/auth/request`](#이메일-인증-코드-요청-api) | 이메일 인증 코드 요청 | N/A          | N/A           |
 | POST   | [`/member/email/auth/confirm`](#이메일-인증-코드-확인-api) | 이메일 인증 코드 확인 | N/A          | N/A           |
-| POST   | [`/member/unfollow/{followingId}`](#회원-언팔로우-api)  | 회원 언팔로우      | Required     | N/A           |
 
 ---
 
@@ -24,7 +24,9 @@
 - **Description**: 새로운 사용자를 등록합니다.
 
 #### Request Body
+
 - **Content-Type**: `application/json`
+
 ```json
 {
     "email": "test@example.com",
@@ -77,7 +79,9 @@
 - **Description**: 사용자가 로그인합니다.
 
 #### Request Body
+
 - **Content-Type**: `application/json`
+
 ```json
 {
     "email": "admin@gmail.com",
@@ -89,17 +93,18 @@
 
 ```json
 {
-  "code": 200,
-  "message": "정상적으로 처리되었습니다.",
-  "data": {
-    "accessToken": "JWT_ACCESS_TOKEN",
-    "refreshToken": "JWT_REFRESH_TOKEN"
-  }
+    "code": 200,
+    "message": "정상적으로 처리되었습니다.",
+    "data": {
+        "accessToken": "JWT_ACCESS_TOKEN",
+        "refreshToken": "JWT_REFRESH_TOKEN"
+    }
 }
 ```
+
 ---
 
-## 로그인 API
+## 로그아웃 API
 
 - **Method**: `POST`
 - **Endpoint**: `/member/logout`
@@ -112,6 +117,213 @@
 {
     "code": 200,
     "message": "정상적으로 로그아웃 처리되었습니다."
+}
+```
+
+---
+
+## 회원 팔로우 API
+
+- **Method**: `POST`
+- **Endpoint**: `/member/follow/{followingId}`
+- **Description**: 다른 사용자를 팔로우합니다.
+- **Headers["Authorization"]**: Bearer {JWT_ACCESS_TOKEN}
+
+#### Response
+
+```json
+{
+    "code": 200,
+    "message": "정상적으로 처리되었습니다."
+}
+```
+
+---
+
+## 회원 언팔로우 API
+
+- **Method**: `POST`
+- **Endpoint**: `/member/unfollow/{followingId}`
+- **Description**: 다른 사용자를 언팔로우합니다.
+- **Headers["Authorization"]**: Bearer {JWT_ACCESS_TOKEN}
+
+#### Response
+
+```json
+{
+    "code": 200,
+    "message": "정상적으로 처리되었습니다."
+}
+```
+---
+
+## 내 프로필 조회 API
+
+- **Method**: `GET`
+- **Endpoint**: `/member/me/profile`
+- **Description**: 내 프로필 정보를 조회합니다.
+- **Headers["Authorization"]**: Bearer {JWT_ACCESS_TOKEN}
+
+#### Response
+
+```json
+{
+    "code": 200,
+    "message": "정상적으로 처리되었습니다.",
+    "data": {
+        "id": 1,
+        "email": "admin@gmail.com",
+        "nickname": "관리자",
+        "phoneNumber": "010-000-0000",
+        "name": "관리자",
+        "profileImage": "https://our-home-recipe-bucket.s3.ap-northeast-2.amazonaws.com/no-image.jpg",
+        "introduce": null
+    }
+}
+
+```
+---
+
+## 내 프로필 수정 API
+
+- **Method**: `POST`
+- **Endpoint**: `/member/me/profile`
+- **Description**: 내 프로필 정보를 수정합니다.
+- **Headers["Authorization"]**: Bearer {JWT_ACCESS_TOKEN}
+
+#### Response
+
+```json
+{
+    "code": 200,
+    "message": "프로필 수정이 정상적으로 처리되었습니다.",
+    "data": {
+        "id": 1
+    }
+}
+
+```
+---
+
+## 회원 검색 API
+- **Method**: `GET`
+- **Endpoint**: `/member/search/{nickname}?page=0` -> PathVariable: nickname, RequestParam: page
+- **Description**: 닉네임으로 회원을 검색합니다.
+- **Headers["Authorization"]**: Bearer {JWT_ACCESS_TOKEN}
+
+#### Response
+
+```json
+{
+    "code": 200,
+    "message": "정상적으로 처리되었습니다.",
+    "data": {
+        "totalPages": 1,
+        "totalElements": 2,
+        "size": 10,
+        "content": [
+            {
+                "id": 2,
+                "nickname": "회원 닉네임"
+            },
+            {
+                "id": 3,
+                "nickname": "회원 닉네임2"
+            }
+        ],
+        "number": 0,
+        "sort": {
+            "empty": true,
+            "sorted": false,
+            "unsorted": true
+        },
+        "pageable": {
+            "pageNumber": 0,
+            "pageSize": 10,
+            "sort": {
+                "empty": true,
+                "sorted": false,
+                "unsorted": true
+            },
+            "offset": 0,
+            "paged": true,
+            "unpaged": false
+        },
+        "numberOfElements": 2,
+        "first": true,
+        "last": true,
+        "empty": false
+    }
+}
+
+```
+---
+
+## 토큰 재발급 API
+- **Method**: `GET`
+- **Endpoint**: `/member/token/refresh`
+- **Description**: 액세스 토큰, 리프래시 토큰을 재발급받습니다.
+- **Headers["Authorization"]**: Bearer {JWT_REFRESH_TOKEN}
+
+#### Response
+
+```json
+{
+    "code": 200,
+    "message": "정상적으로 처리되었습니다.",
+    "data": {
+        "accessToken": "NEW_JWT_ACCESS_TOKEN",
+        "refreshToken": "NEW_JWT_REFRESH_TOKEN"
+    }
+}
+
+```
+---
+
+## 이메일 인증 코드 요청 API
+- **Method**: `POST`
+- **Endpoint**: `/member/email/auth/request`
+- **Description**: 이메일 인증 코드를 요청합니다.
+
+#### Request Body
+- **Content-type**: application/json 
+```json
+{
+  "email": "admin@gmail.com"
+}
+```
+
+#### Response
+
+```json
+{
+    "code": 200,
+    "message": "인증 메일이 정상적으로 발송되었습니다."
+}
+
+```
+---
+
+## 이메일 인증 코드 확인 API
+- **Method**: `POST`
+- **Endpoint**: `/member/email/auth/confirm`
+- **Description**: 이메일 인증 코드를 확인합니다.
+
+#### Request Body
+- **Content-type**: application/json
+```json
+{
+    "email": "admin@gmail.com",
+    "authCode": "이메일에 발급된 인증 코드"
+}
+```
+
+#### Response
+
+```json
+{
+    "code": 200,
+    "message": "이메일 인증이 정상적으로 처리되었습니다."
 }
 ```
 ---
