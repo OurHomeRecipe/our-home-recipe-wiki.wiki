@@ -1,0 +1,377 @@
+## 레시피 API Endpoints
+
+| Method | Endpoint                                        | Description    | Access Token |
+|--------|-------------------------------------------------|----------------|--------------|
+| GET    | [`/recipe/metadata`](#레시피-메타데이터-조회-api)         | 레시피 메타데이터 조회   | N/A          |
+| POST   | [`/recipe/register`](#레시피-등록-api)               | 레시피 등록         | Required     |
+| GET    | [`/recipe/search`](#레시피-이름-조회-api)              | 레시피 이름 조회      | N/A          |
+| GET    | [`/recipe/member/search`](#레시피-회원-닉네임-조회-api)   | 레시피 회원 닉네임 조회  | N/A          |
+| GET    | [`/recipe/guest/{recipeId}`](#레시피-상세-조회게스트-api) | 레시피 상세 조회(게스트) | N/A          |
+| POST   | [`/recipe/comment`](#레시피-댓글-등록-api)             | 레시피 댓글 등록      | Required     |
+
+---
+
+## 레시피 메타데이터 조회 API
+
+- **Method**: `GET`
+- **Endpoint**: `/recipe/metadata`
+- **Description**: 레시피 메타데이터를 조회합니다.
+
+#### Response
+
+```json
+{
+    "code": 200,
+    "message": "정상적으로 처리되었습니다.",
+    "data": {
+        "ingredients": [
+            {
+                "ingredientId": 1,
+                "ingredientName": "대파"
+            },
+            {
+                "ingredientId": 2,
+                "ingredientName": "청양고추"
+            },
+            {
+                "ingredientId": 3,
+                "ingredientName": "쌀뜨물"
+            }
+        ],
+        "tags": [
+            {
+                "tagTypeName": "식사 시간",
+                "tags": [
+                    {
+                        "tagId": 1,
+                        "tagName": "아침"
+                    },
+                    {
+                        "tagId": 2,
+                        "tagName": "점심"
+                    },
+                    {
+                        "tagId": 3,
+                        "tagName": "저녁"
+                    }
+                ]
+            },
+            {
+                "tagTypeName": "계절",
+                "tags": [
+                    {
+                        "tagId": 8,
+                        "tagName": "봄"
+                    },
+                    {
+                        "tagId": 9,
+                        "tagName": "여름"
+                    },
+                    {
+                        "tagId": 10,
+                        "tagName": "가을"
+                    },
+                    {
+                        "tagId": 11,
+                        "tagName": "겨울"
+                    }
+                ]
+            },
+            {
+                "tagTypeName": "인분",
+                "tags": [
+                    {
+                        "tagId": 12,
+                        "tagName": "1인분"
+                    },
+                    {
+                        "tagId": 13,
+                        "tagName": "2인분"
+                    },
+                    {
+                        "tagId": 14,
+                        "tagName": "3인분"
+                    },
+                    {
+                        "tagId": 15,
+                        "tagName": "4인분"
+                    },
+                    {
+                        "tagId": 16,
+                        "tagName": "가족"
+                    }
+                ]
+            },
+            {
+                "tagTypeName": "목적",
+                "tags": [
+                    {
+                        "tagId": 4,
+                        "tagName": "일상"
+                    },
+                    {
+                        "tagId": 5,
+                        "tagName": "파티"
+                    },
+                    {
+                        "tagId": 6,
+                        "tagName": "다이어트"
+                    },
+                    {
+                        "tagId": 7,
+                        "tagName": "손님"
+                    }
+                ]
+            }
+        ]
+    }
+}
+```
+
+---
+
+
+---
+
+## 레시피 등록 API
+
+- **Method**: `POST`
+- **Endpoint**: `/recipe/register`
+- **Description**: 새로운 레시피를 등록합니다.
+
+#### Request Body
+
+- **Content-Type**: `application/json`
+
+```json
+{
+    "recipeName": "레시피 테스트",
+    "description": "레시피 테스트 설명",
+    "tags": [
+        {
+            "tagId": 12,
+            "tagName": "1인분",
+            "tagTypeName": "인분"
+        }
+    ],
+    "ingredients": [
+        {
+            "ingredientId": 5,
+            "ingredientName": "돼지고기",
+            "ingredientQuantity": "100"
+        }
+    ]
+}
+```
+
+#### Response
+
+```json
+{
+    "code": 201,
+    "message": "정상적으로 생성되었습니다.",
+    "data": {
+        "id": 3
+    }
+}
+
+```
+
+---
+
+---
+
+## 레시피 이름 조회 API
+
+- **Method**: `GET`
+- **Endpoint**: `/recipe/search?name=돼지&page=0` -> RequestParam: name, page
+- **Description**: 레시피 이름으로 레시피를 조회합니다.
+
+#### Response
+
+```json
+{
+    "code": 200,
+    "message": "정상적으로 처리되었습니다.",
+    "data": {
+        "totalPages": 1,
+        "totalElements": 2,
+        "size": 9,
+        "content": [
+            {
+                "recipeId": 1,
+                "recipeName": "돼지고기",
+                "rating": 0.0,
+                "viewCount": 1,
+                "createdBy": "관리자 닉네임"
+            },
+            {
+                "recipeId": 2,
+                "recipeName": "돼지고기 테스트",
+                "rating": 0.0,
+                "viewCount": 10,
+                "createdBy": "관리자 닉네임"
+            }
+        ],
+        "number": 0,
+        "sort": {
+            "empty": true,
+            "sorted": false,
+            "unsorted": true
+        },
+        "pageable": {
+            "pageNumber": 0,
+            "pageSize": 9,
+            "sort": {
+                "empty": true,
+                "sorted": false,
+                "unsorted": true
+            },
+            "offset": 0,
+            "paged": true,
+            "unpaged": false
+        },
+        "numberOfElements": 2,
+        "first": true,
+        "last": true,
+        "empty": false
+    }
+}
+
+```
+
+---
+
+---
+
+## 레시피 회원 닉네임 조회 API
+
+- **Method**: `GET`
+- **Endpoint**: `/recipe/member/search?nickname=관리자 닉네임&page=0` -> RequestParam: nickname, page
+- **Description**: 레시피를 올린 회원의 닉네임을 조회합니다.
+
+#### Response
+
+```json
+{
+    "code": 200,
+    "message": "정상적으로 처리되었습니다.",
+    "data": {
+        "totalPages": 1,
+        "totalElements": 2,
+        "size": 9,
+        "content": [
+            {
+                "recipeId": 1,
+                "recipeName": "돼지고기",
+                "rating": 0.0,
+                "viewCount": 1,
+                "createdBy": "관리자 닉네임"
+            },
+            {
+                "recipeId": 2,
+                "recipeName": "돼지고기 테스트",
+                "rating": 0.0,
+                "viewCount": 10,
+                "createdBy": "관리자 닉네임"
+            }
+        ],
+        "number": 0,
+        "sort": {
+            "empty": true,
+            "sorted": false,
+            "unsorted": true
+        },
+        "pageable": {
+            "pageNumber": 0,
+            "pageSize": 9,
+            "sort": {
+                "empty": true,
+                "sorted": false,
+                "unsorted": true
+            },
+            "offset": 0,
+            "paged": true,
+            "unpaged": false
+        },
+        "numberOfElements": 2,
+        "first": true,
+        "last": true,
+        "empty": false
+    }
+}
+
+```
+
+---
+
+
+## 레시피 상세 조회(게스트) API
+
+- **Method**: `GET`
+- **Endpoint**: `/recipe/guest/{recipeId}` -> PathVariable: recipeId
+- **Description**: 게스트 사용자가 레시피 상세 정보를 조회합니다.
+
+#### Response
+
+```json
+{
+    "code": 200,
+    "message": "정상적으로 처리되었습니다.",
+    "data": {
+        "recipeId": 1,
+        "recipeName": "돼지고기",
+        "recipeImage": "https://our-home-recipe-bucket.s3.ap-northeast-2.amazonaws.com/no-image.jpg",
+        "tags": [
+            {"tagTypeName": "식사 시간", "tags": [{"tagId": 1, "tagName": "아침"}]}
+        ],
+        "ingredients": [
+            {"ingredientId": 1, "ingredientName": "대파", "ingredientQuantity": 2.00, "ingredientUnit": "ea"},
+            {"ingredientId": 5, "ingredientName": "돼지고기", "ingredientQuantity": 100.00, "ingredientUnit": "g"}
+        ],
+        "member": {
+            "memberId": 1,
+            "memberNickname": "관리자 닉네임",
+            "memberProfileImage": "https://our-home-recipe-bucket.s3.ap-northeast-2.amazonaws.com/no-image.jpg"
+        }
+    }
+}
+
+```
+
+---
+
+
+## 레시피 댓글 등록 API
+
+- **Method**: `POST`
+- **Endpoint**: `/recipe/comment`
+- **Description**: 레시피에 댓글을 등록합니다.
+
+#### Request Body
+
+- **Content-Type**: `application/json`
+
+```json
+{
+    "recipeId": "1",
+    "comment": "맛있네요?"
+}
+```
+
+#### Response
+
+```json
+{
+    "code": 201,
+    "message": "정상적으로 생성되었습니다.",
+    "data": {
+        "id": 1
+    }
+}
+
+```
+
+---
+
+---

@@ -155,6 +155,7 @@
     "message": "정상적으로 처리되었습니다."
 }
 ```
+
 ---
 
 ## 내 프로필 조회 API
@@ -182,6 +183,7 @@
 }
 
 ```
+
 ---
 
 ## 내 프로필 수정 API
@@ -190,6 +192,25 @@
 - **Endpoint**: `/member/me/profile`
 - **Description**: 내 프로필 정보를 수정합니다.
 - **Headers["Authorization"]**: Bearer {JWT_ACCESS_TOKEN}
+
+#### Request Body
+
+- **Content-Type**: `multipart/form-data`
+
+##### Fields:
+
+1. **member** (JSON, optional)
+    - 프로필 정보를 담은 JSON 객체
+    - ```json
+        {
+          "nickname": "변경할 닉네임",
+          "introduce": "변경할 소개"
+        }
+      ```
+      
+2. **profileImage** (file, optional)
+    - 업로드할 프로필 이미지 파일
+    - JPEG 또는 PNG 파일
 
 #### Response
 
@@ -203,9 +224,11 @@
 }
 
 ```
+
 ---
 
 ## 회원 검색 API
+
 - **Method**: `GET`
 - **Endpoint**: `/member/search/{nickname}?page=0` -> PathVariable: nickname, RequestParam: page
 - **Description**: 닉네임으로 회원을 검색합니다.
@@ -257,9 +280,11 @@
 }
 
 ```
+
 ---
 
 ## 토큰 재발급 API
+
 - **Method**: `GET`
 - **Endpoint**: `/member/token/refresh`
 - **Description**: 액세스 토큰, 리프래시 토큰을 재발급받습니다.
@@ -278,18 +303,22 @@
 }
 
 ```
+
 ---
 
 ## 이메일 인증 코드 요청 API
+
 - **Method**: `POST`
 - **Endpoint**: `/member/email/auth/request`
 - **Description**: 이메일 인증 코드를 요청합니다.
 
 #### Request Body
-- **Content-type**: application/json 
+
+- **Content-type**: application/json
+
 ```json
 {
-  "email": "admin@gmail.com"
+    "email": "admin@gmail.com"
 }
 ```
 
@@ -302,15 +331,19 @@
 }
 
 ```
+
 ---
 
 ## 이메일 인증 코드 확인 API
+
 - **Method**: `POST`
 - **Endpoint**: `/member/email/auth/confirm`
 - **Description**: 이메일 인증 코드를 확인합니다.
 
 #### Request Body
+
 - **Content-type**: application/json
+
 ```json
 {
     "email": "admin@gmail.com",
@@ -326,4 +359,5 @@
     "message": "이메일 인증이 정상적으로 처리되었습니다."
 }
 ```
+
 ---
