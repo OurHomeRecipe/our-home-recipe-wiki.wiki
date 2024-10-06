@@ -8,7 +8,7 @@
 | GET    | [`/recipe/member/search`](#레시피-회원-닉네임-조회-api)   | 레시피 회원 닉네임 조회  | N/A          |
 | GET    | [`/recipe/guest/{recipeId}`](#레시피-상세-조회게스트-api) | 레시피 상세 조회(게스트) | N/A          |
 | POST   | [`/recipe/comment`](#레시피-댓글-등록-api)             | 레시피 댓글 등록      | Required     |
-| GET    | [`/recipe/comment`](#레시피-댓글-조회-api)             | 레시피 댓글 등록      | N/A          |
+| GET    | [`/recipe/comment`](#레시피-댓글-조회-api)             | 레시피 댓글 조회      | N/A          |
 
 ---
 
