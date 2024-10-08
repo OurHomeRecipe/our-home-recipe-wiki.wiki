@@ -137,33 +137,42 @@
 ## 레시피 등록 API
 
 - **Method**: `POST`
-- **Endpoint**: `/recipe/register`
-- **Description**: 새로운 레시피를 등록합니다.
+- **Endpoint**: `/member/me/profile`
+- **Description**: 내 프로필 정보를 수정합니다.
+- **Headers["Authorization"]**: Bearer {JWT_ACCESS_TOKEN}
 
 #### Request Body
 
 - **Content-Type**: `application/json`
 
-```json
-{
-    "recipeName": "레시피 테스트",
-    "description": "레시피 테스트 설명",
-    "tags": [
+##### Fields:
+
+1. **recipe** (JSON, optional)
+    - 프로필 정보를 담은 JSON 객체
+    - ```json
         {
-            "tagId": 12,
-            "tagName": "1인분",
-            "tagTypeName": "인분"
+            "recipeName": "레시피 테스트",
+            "description": "레시피 테스트 설명",
+            "tags": [
+                        {
+                            "tagId": 12,
+                            "tagName": "1인분",
+                            "tagTypeName": "인분"
+                        }
+                    ],
+            "ingredients": [
+                        {
+                            "ingredientId": 5,
+                            "ingredientName": "돼지고기",
+                            "ingredientQuantity": "100"
+                        }
+                    ]
         }
-    ],
-    "ingredients": [
-        {
-            "ingredientId": 5,
-            "ingredientName": "돼지고기",
-            "ingredientQuantity": "100"
-        }
-    ]
-}
-```
+        ```
+
+2. **recipeImage** (file, optional)
+   - 업로드할 프로필 이미지 파일
+   - JPEG 또는 PNG 파일
 
 #### Response
 
