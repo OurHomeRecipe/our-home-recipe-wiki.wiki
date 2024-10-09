@@ -14,6 +14,8 @@
 | GET    | [`/member/token/refresh`](#토큰-재발급-api)            | 토큰 재발급       | N/A          | Required      |
 | POST   | [`/member/email/auth/request`](#이메일-인증-코드-요청-api) | 이메일 인증 코드 요청 | N/A          | N/A           |
 | POST   | [`/member/email/auth/confirm`](#이메일-인증-코드-확인-api) | 이메일 인증 코드 확인 | N/A          | N/A           |
+| POST   | [`/member/email/auth/confirm`](#이메일-인증-코드-확인-api) | 이메일 인증 코드 확인 | N/A          | N/A           |
+| POST   | [`/member/password/reset`](#비밀번호-초기화-api)         | 이메일 인증 코드 확인 | N/A          | N/A           |
 
 ---
 
@@ -207,7 +209,7 @@
           "introduce": "변경할 소개"
         }
       ```
-      
+
 2. **profileImage** (file, optional)
     - 업로드할 프로필 이미지 파일
     - JPEG 또는 PNG 파일
@@ -357,6 +359,35 @@
 {
     "code": 200,
     "message": "이메일 인증이 정상적으로 처리되었습니다."
+}
+```
+
+---
+
+## 비밀번호 초기화 API
+
+- **Method**: `POST`
+- **Endpoint**: `/member/password/reset`
+- **Description**: 새로운 비밀번호 발급 후 이메일로 전송합니다.
+
+#### Request Body
+
+- **Content-type**: application/json
+
+```json
+{
+    "email": "admin@gmail.com",
+    "name": "관리자",
+    "phoneNumber": "010-1234-5678"
+}
+```
+
+#### Response
+
+```json
+{
+   "code": 200,
+   "message": "비밀번호 초기화 메일이 정상적으로 발송되었습니다."
 }
 ```
 
