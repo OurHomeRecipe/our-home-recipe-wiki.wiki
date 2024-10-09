@@ -131,9 +131,6 @@
 
 ---
 
-
----
-
 ## 레시피 등록 API
 
 - **Method**: `POST`
@@ -194,7 +191,7 @@
 ## 레시피 이름 조회 API
 
 - **Method**: `GET`
-- **Endpoint**: `/recipe/search?name=돼지&page=0` -> RequestParam: name, page
+- **Endpoint**: `/recipe/search?name=돼지&page=0` -> RequestParam: name(option 생략시 전체 조회), page
 - **Description**: 레시피 이름으로 레시피를 조회합니다.
 
 #### Response
@@ -256,7 +253,7 @@
 ## 레시피 회원 닉네임 조회 API
 
 - **Method**: `GET`
-- **Endpoint**: `/recipe/member/search?nickname=관리자 닉네임&page=0` -> RequestParam: nickname, page
+- **Endpoint**: `/recipe/member/search?nickname=관리자 닉네임&page=0` -> RequestParam: nickname(option 생략시 전체 조회), page
 - **Description**: 레시피를 올린 회원의 닉네임을 조회합니다.
 
 #### Response
@@ -314,7 +311,6 @@
 
 ---
 
-
 ## 레시피 상세 조회(게스트) API
 
 - **Method**: `GET`
@@ -349,7 +345,6 @@
 ```
 
 ---
-
 
 ## 레시피 댓글 등록 API
 
