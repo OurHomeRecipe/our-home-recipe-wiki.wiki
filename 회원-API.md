@@ -14,8 +14,7 @@
 | GET    | [`/member/token/refresh`](#토큰-재발급-api)            | 토큰 재발급       | N/A          | Required      |
 | POST   | [`/member/email/auth/request`](#이메일-인증-코드-요청-api) | 이메일 인증 코드 요청 | N/A          | N/A           |
 | POST   | [`/member/email/auth/confirm`](#이메일-인증-코드-확인-api) | 이메일 인증 코드 확인 | N/A          | N/A           |
-| POST   | [`/member/email/auth/confirm`](#이메일-인증-코드-확인-api) | 이메일 인증 코드 확인 | N/A          | N/A           |
-| POST   | [`/member/password/reset`](#비밀번호-초기화-api)         | 이메일 인증 코드 확인 | N/A          | N/A           |
+| POST   | [`/member/password/reset`](#비밀번호-초기화-api)         | 비밀번호-초기화     | N/A          | N/A           |
 
 ---
 
@@ -386,8 +385,8 @@
 
 ```json
 {
-   "code": 200,
-   "message": "비밀번호 초기화 메일이 정상적으로 발송되었습니다."
+    "code": 200,
+    "message": "비밀번호 초기화 메일이 정상적으로 발송되었습니다."
 }
 ```
 
