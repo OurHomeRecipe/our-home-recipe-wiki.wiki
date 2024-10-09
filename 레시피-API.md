@@ -134,13 +134,13 @@
 ## 레시피 등록 API
 
 - **Method**: `POST`
-- **Endpoint**: `/member/me/profile`
-- **Description**: 내 프로필 정보를 수정합니다.
+- **Endpoint**: `/recipe/register`
+- **Description**: 레시피 등록합니다.
 - **Headers["Authorization"]**: Bearer {JWT_ACCESS_TOKEN}
 
 #### Request Body
 
-- **Content-Type**: `application/json`
+- **Content-Type**: `multipart/form-data`
 
 ##### Fields:
 
