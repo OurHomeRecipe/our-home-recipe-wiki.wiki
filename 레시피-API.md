@@ -28,15 +28,18 @@
         "ingredients": [
             {
                 "ingredientId": 1,
-                "ingredientName": "대파"
+                "ingredientName": "대파",
+                "ingredientUnit": "ea"
             },
             {
                 "ingredientId": 2,
-                "ingredientName": "청양고추"
+                "ingredientName": "청양고추",
+               "ingredientUnit": "ea"
             },
             {
                 "ingredientId": 3,
-                "ingredientName": "쌀뜨물"
+                "ingredientName": "쌀뜨물",
+               "ingredientUnit": "ml"
             }
         ],
         "tags": [
