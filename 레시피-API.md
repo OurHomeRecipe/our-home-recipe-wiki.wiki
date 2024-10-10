@@ -9,6 +9,7 @@
 | GET    | [`/recipe/guest/{recipeId}`](#레시피-상세-조회게스트-api) | 레시피 상세 조회(게스트) | N/A          |
 | POST   | [`/recipe/comment`](#레시피-댓글-등록-api)             | 레시피 댓글 등록      | Required     |
 | GET    | [`/recipe/comment`](#레시피-댓글-조회-api)             | 레시피 댓글 조회      | N/A          |
+| GET    | [`/me`](#나의-레시피-조회-api)                         | 나의 레시피 조회      | Required     |
 
 ---
 
@@ -34,12 +35,12 @@
             {
                 "ingredientId": 2,
                 "ingredientName": "청양고추",
-               "ingredientUnit": "ea"
+                "ingredientUnit": "ea"
             },
             {
                 "ingredientId": 3,
                 "ingredientName": "쌀뜨물",
-               "ingredientUnit": "ml"
+                "ingredientUnit": "ml"
             }
         ],
         "tags": [
@@ -171,8 +172,8 @@
         ```
 
 2. **recipeImage** (file, optional)
-   - 업로드할 프로필 이미지 파일
-   - JPEG 또는 PNG 파일
+    - 업로드할 프로필 이미지 파일
+    - JPEG 또는 PNG 파일
 
 #### Response
 
@@ -249,7 +250,6 @@
 }
 
 ```
-
 
 ---
 
@@ -331,11 +331,29 @@
         "recipeName": "돼지고기",
         "recipeImage": "https://our-home-recipe-bucket.s3.ap-northeast-2.amazonaws.com/no-image.jpg",
         "tags": [
-            {"tagTypeName": "식사 시간", "tags": [{"tagId": 1, "tagName": "아침"}]}
+            {
+                "tagTypeName": "식사 시간",
+                "tags": [
+                    {
+                        "tagId": 1,
+                        "tagName": "아침"
+                    }
+                ]
+            }
         ],
         "ingredients": [
-            {"ingredientId": 1, "ingredientName": "대파", "ingredientQuantity": 2.00, "ingredientUnit": "ea"},
-            {"ingredientId": 5, "ingredientName": "돼지고기", "ingredientQuantity": 100.00, "ingredientUnit": "g"}
+            {
+                "ingredientId": 1,
+                "ingredientName": "대파",
+                "ingredientQuantity": 2.00,
+                "ingredientUnit": "ea"
+            },
+            {
+                "ingredientId": 5,
+                "ingredientName": "돼지고기",
+                "ingredientQuantity": 100.00,
+                "ingredientUnit": "g"
+            }
         ],
         "member": {
             "memberId": 1,
@@ -354,6 +372,7 @@
 - **Method**: `POST`
 - **Endpoint**: `/recipe/comment`
 - **Description**: 레시피 댓글을 등록합니다.
+- **Headers["Authorization"]**: Bearer {JWT_ACCESS_TOKEN}
 
 #### Request Body
 
@@ -433,4 +452,67 @@
 
 ```
 
+---
+
+## 나의 레시피 조회 API
+
+- **Method**: `GET`
+- **Endpoint**: `/me?page=0` -> RequestParam: page
+- **Description**: 내가 등록한 레시피를 조회합니다.
+- - **Headers["Authorization"]**: Bearer {JWT_ACCESS_TOKEN}
+
+#### Response
+
+```json
+{
+   "code": 200,
+   "message": "정상적으로 처리되었습니다.",
+   "data": {
+      "totalPages": 1,
+      "totalElements": 2,
+      "size": 10,
+      "content": [
+         {
+            "recipeId": 1,
+            "recipeName": "돼지고기",
+            "recipeImage": "https://our-home-recipe-bucket.s3.ap-northeast-2.amazonaws.com/no-image.jpg",
+            "rating": 0.0,
+            "viewCount": 0,
+            "createdBy": "관리자 닉네임"
+         },
+         {
+            "recipeId": 2,
+            "recipeName": "돼지고기 테스트",
+            "recipeImage": "https://our-home-recipe-bucket.s3.ap-northeast-2.amazonaws.com/no-image.jpg",
+            "rating": 0.0,
+            "viewCount": 10,
+            "createdBy": "관리자 닉네임"
+         }
+      ],
+      "number": 0,
+      "sort": {
+         "empty": true,
+         "sorted": false,
+         "unsorted": true
+      },
+      "pageable": {
+         "pageNumber": 0,
+         "pageSize": 10,
+         "sort": {
+            "empty": true,
+            "sorted": false,
+            "unsorted": true
+         },
+         "offset": 0,
+         "paged": true,
+         "unpaged": false
+      },
+      "first": true,
+      "last": true,
+      "numberOfElements": 2,
+      "empty": false
+   }
+}
+
+```
 ---
