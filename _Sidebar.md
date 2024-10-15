@@ -64,6 +64,7 @@
 
 #### 10월 3주차
 * 🗓️ [(10.14 [월])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(10.14-%5B%EC%9B%94%5D))
+* 🗓️ [(10.15 [화])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/SCRUM-(10.15-%5B%ED%99%94%5D))
 
 ## 📅 정기 회의
 * 📅 [정기회의 (09.07 [토])](https://github.com/OurHomeRecipe/our-home-recipe-wiki/wiki/%F0%9F%93%85-%EC%A0%95%EA%B8%B0%ED%9A%8C%EC%9D%98-(09.07-%5B%ED%86%A0%5D))
