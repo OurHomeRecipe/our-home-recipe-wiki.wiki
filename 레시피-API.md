@@ -9,7 +9,7 @@
 | GET    | [`/recipe/guest/{recipeId}`](#레시피-상세-조회게스트-api) | 레시피 상세 조회(게스트) | N/A          |
 | GET    | [`/me`](#나의-레시피-조회-api)                         | 나의 레시피 조회      | Required     |
 | POST   | [`/recipe/review`](#레시피-리뷰-등록-api)              | 레시피 리뷰 등록      | Required     |
-
+| GET    | [`/recipe/review`](#레시피-리뷰-조회-api)              | 레시피 리뷰 조회      | N/A          |
 
 ---
 
@@ -370,69 +370,71 @@
 - **Method**: `GET`
 - **Endpoint**: `/me?page=0` -> RequestParam: page
 - **Description**: 내가 등록한 레시피를 조회합니다.
-- - **Headers["Authorization"]**: Bearer {JWT_ACCESS_TOKEN}
+-
+    - **Headers["Authorization"]**: Bearer {JWT_ACCESS_TOKEN}
 
 #### Response
 
 ```json
 {
-   "code": 200,
-   "message": "정상적으로 처리되었습니다.",
-   "data": {
-      "totalPages": 1,
-      "totalElements": 2,
-      "size": 10,
-      "content": [
-         {
-            "recipeId": 1,
-            "recipeName": "돼지고기",
-            "recipeImage": "https://our-home-recipe-bucket.s3.ap-northeast-2.amazonaws.com/no-image.jpg",
-            "rating": 0.0,
-            "viewCount": 0,
-            "createdBy": "관리자 닉네임"
-         },
-         {
-            "recipeId": 2,
-            "recipeName": "돼지고기 테스트",
-            "recipeImage": "https://our-home-recipe-bucket.s3.ap-northeast-2.amazonaws.com/no-image.jpg",
-            "rating": 0.0,
-            "viewCount": 10,
-            "createdBy": "관리자 닉네임"
-         }
-      ],
-      "number": 0,
-      "sort": {
-         "empty": true,
-         "sorted": false,
-         "unsorted": true
-      },
-      "pageable": {
-         "pageNumber": 0,
-         "pageSize": 10,
-         "sort": {
+    "code": 200,
+    "message": "정상적으로 처리되었습니다.",
+    "data": {
+        "totalPages": 1,
+        "totalElements": 2,
+        "size": 10,
+        "content": [
+            {
+                "recipeId": 1,
+                "recipeName": "돼지고기",
+                "recipeImage": "https://our-home-recipe-bucket.s3.ap-northeast-2.amazonaws.com/no-image.jpg",
+                "rating": 0.0,
+                "viewCount": 0,
+                "createdBy": "관리자 닉네임"
+            },
+            {
+                "recipeId": 2,
+                "recipeName": "돼지고기 테스트",
+                "recipeImage": "https://our-home-recipe-bucket.s3.ap-northeast-2.amazonaws.com/no-image.jpg",
+                "rating": 0.0,
+                "viewCount": 10,
+                "createdBy": "관리자 닉네임"
+            }
+        ],
+        "number": 0,
+        "sort": {
             "empty": true,
             "sorted": false,
             "unsorted": true
-         },
-         "offset": 0,
-         "paged": true,
-         "unpaged": false
-      },
-      "first": true,
-      "last": true,
-      "numberOfElements": 2,
-      "empty": false
-   }
+        },
+        "pageable": {
+            "pageNumber": 0,
+            "pageSize": 10,
+            "sort": {
+                "empty": true,
+                "sorted": false,
+                "unsorted": true
+            },
+            "offset": 0,
+            "paged": true,
+            "unpaged": false
+        },
+        "first": true,
+        "last": true,
+        "numberOfElements": 2,
+        "empty": false
+    }
 }
 
 ```
+
 ---
 
 ## 레시피 리뷰 등록 API
 
 - **Method**: `POST`
 - **Endpoint**: `/recipe/review`
-- **Description**: 레시피 리뷰를 등록합니다..
+- **Description**: 레시피 리뷰를 등록합니다.
 - **Headers["Authorization"]**: Bearer {JWT_ACCESS_TOKEN}
 
 #### Request Body
@@ -441,9 +443,9 @@
 
 ```json
 {
-   "recipeId": 1,
-   "content": "레시피 리뷰 등록1",
-   "rating": "0.5"
+    "recipeId": 1,
+    "content": "레시피 리뷰 등록1",
+    "rating": "0.5"
 }
 ```
 
@@ -451,11 +453,73 @@
 
 ```json
 {
-   "code": 201,
-   "message": "정상적으로 생성되었습니다.",
-   "data": {
-      "review_id": 2
-   }
+    "code": 201,
+    "message": "정상적으로 생성되었습니다.",
+    "data": {
+        "review_id": 2
+    }
+}
+```
+
+---
+
+## 레시피 리뷰 조회 API
+
+- **Method**: `GET`
+- **Endpoint**: `/recipe/review?recipeId=1&page=0` -> RequestParam: recipeId, page
+- **Description**: 레시피 리뷰를 조회합니다.
+
+#### Response
+
+```json
+{
+    "code": 200,
+    "message": "정상적으로 처리되었습니다.",
+    "data": {
+        "totalPages": 1,
+        "totalElements": 2,
+        "first": true,
+        "last": true,
+        "size": 9,
+        "content": [
+            {
+                "reviewId": 1,
+                "content": "레시피 리뷰 등록",
+                "rating": 1.5,
+                "createdBy": "성오",
+                "createdAt": "2024-10-15T16:48:36",
+                "updatedAt": "2024-10-15T16:48:36"
+            },
+            {
+                "reviewId": 2,
+                "content": "레시피 리뷰 등록1",
+                "rating": 0.5,
+                "createdBy": "성오",
+                "createdAt": "2024-10-15T16:51:02",
+                "updatedAt": "2024-10-15T16:51:02"
+            }
+        ],
+        "number": 0,
+        "sort": {
+            "empty": true,
+            "unsorted": true,
+            "sorted": false
+        },
+        "pageable": {
+            "pageNumber": 0,
+            "pageSize": 9,
+            "sort": {
+                "empty": true,
+                "unsorted": true,
+                "sorted": false
+            },
+            "offset": 0,
+            "unpaged": false,
+            "paged": true
+        },
+        "numberOfElements": 2,
+        "empty": false
+    }
 }
 ```
 
