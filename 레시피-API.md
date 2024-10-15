@@ -8,6 +8,8 @@
 | GET    | [`/recipe/member/search`](#레시피-회원-닉네임-조회-api)   | 레시피 회원 닉네임 조회  | N/A          |
 | GET    | [`/recipe/guest/{recipeId}`](#레시피-상세-조회게스트-api) | 레시피 상세 조회(게스트) | N/A          |
 | GET    | [`/me`](#나의-레시피-조회-api)                         | 나의 레시피 조회      | Required     |
+| POST   | [`/recipe/review`](#레시피-리뷰-등록-api)              | 레시피 리뷰 등록      | Required     |
+
 
 ---
 
@@ -185,8 +187,6 @@
 }
 
 ```
-
----
 
 ---
 
@@ -426,4 +426,37 @@
 }
 
 ```
+---
+
+## 레시피 리뷰 등록 API
+
+- **Method**: `POST`
+- **Endpoint**: `/recipe/review`
+- **Description**: 레시피 리뷰를 등록합니다..
+- **Headers["Authorization"]**: Bearer {JWT_ACCESS_TOKEN}
+
+#### Request Body
+
+- **Content-Type**: `application/json`
+
+```json
+{
+   "recipeId": 1,
+   "content": "레시피 리뷰 등록1",
+   "rating": "0.5"
+}
+```
+
+#### Response
+
+```json
+{
+   "code": 201,
+   "message": "정상적으로 생성되었습니다.",
+   "data": {
+      "review_id": 2
+   }
+}
+```
+
 ---
