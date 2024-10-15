@@ -7,8 +7,6 @@
 | GET    | [`/recipe/search`](#레시피-이름-조회-api)              | 레시피 이름 조회      | N/A          |
 | GET    | [`/recipe/member/search`](#레시피-회원-닉네임-조회-api)   | 레시피 회원 닉네임 조회  | N/A          |
 | GET    | [`/recipe/guest/{recipeId}`](#레시피-상세-조회게스트-api) | 레시피 상세 조회(게스트) | N/A          |
-| POST   | [`/recipe/comment`](#레시피-댓글-등록-api)             | 레시피 댓글 등록      | Required     |
-| GET    | [`/recipe/comment`](#레시피-댓글-조회-api)             | 레시피 댓글 조회      | N/A          |
 | GET    | [`/me`](#나의-레시피-조회-api)                         | 나의 레시피 조회      | Required     |
 
 ---
@@ -360,93 +358,6 @@
             "memberNickname": "관리자 닉네임",
             "memberProfileImage": "https://our-home-recipe-bucket.s3.ap-northeast-2.amazonaws.com/no-image.jpg"
         }
-    }
-}
-
-```
-
----
-
-## 레시피 댓글 등록 API
-
-- **Method**: `POST`
-- **Endpoint**: `/recipe/comment`
-- **Description**: 레시피 댓글을 등록합니다.
-- **Headers["Authorization"]**: Bearer {JWT_ACCESS_TOKEN}
-
-#### Request Body
-
-- **Content-Type**: `application/json`
-
-```json
-{
-    "recipeId": "1",
-    "comment": "맛있네요?"
-}
-```
-
-#### Response
-
-```json
-{
-    "code": 201,
-    "message": "정상적으로 생성되었습니다.",
-    "data": {
-        "id": 1
-    }
-}
-
-```
-
----
-
-## 레시피 댓글 조회 API
-
-- **Method**: `GET`
-- **Endpoint**: `/recipe/comment?recipeId=1&page=0` -> RequestParam: recipeId, page
-- **Description**: 레시피 댓글을 조회합니다.
-
-#### Response
-
-```json
-{
-    "code": 200,
-    "message": "정상적으로 처리되었습니다.",
-    "data": {
-        "totalPages": 1,
-        "totalElements": 1,
-        "size": 10,
-        "content": [
-            {
-                "commentId": 1,
-                "comment": "댓글 테스트",
-                "createdBy": "admin@gmail.com",
-                "createdAt": "2024-10-06T19:00:56",
-                "updatedAt": "2024-10-06T19:00:56"
-            }
-        ],
-        "number": 0,
-        "sort": {
-            "empty": true,
-            "sorted": false,
-            "unsorted": true
-        },
-        "pageable": {
-            "pageNumber": 0,
-            "pageSize": 10,
-            "sort": {
-                "empty": true,
-                "sorted": false,
-                "unsorted": true
-            },
-            "offset": 0,
-            "paged": true,
-            "unpaged": false
-        },
-        "numberOfElements": 1,
-        "first": true,
-        "last": true,
-        "empty": false
     }
 }
 
